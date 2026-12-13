@@ -1,5 +1,7 @@
 # TheWorkbook
 
+**English** · [Português (BR)](README.pt.md)
+
 Dynamic **concept-fusion** math workbook generator: exercises where two
 concepts interact in a single problem, with roles (structure / lens /
 constraint) deliberately swapped so no single reflex solves everything.
@@ -16,7 +18,7 @@ modular/quadratic/affine/composition, analytic geometry, plane & solid
 geometry, counting/probability/statistics — see `FUVEST_COVERAGE.md`), plus
 **Fused problems** (`fused_problem`: two-concept items where part (b) depends
 on part (a) — what `--fuvest` generates) —
-499 valid (structure × lens × constraint) combos total, 25 structures.
+516 valid (structure × lens × constraint) combos total, 26 structures.
 Stack: Python + SymPy + NumPy + SQLite + Jinja2 + MCP SDK (stdio server).
 
 ## Setup
