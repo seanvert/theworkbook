@@ -1,0 +1,12 @@
+# {{ title }}
+
+{{ items | length }} concept-fusion problems.
+Work each problem before opening `answers.md`. Difficulty: ★{{ difficulty }} for all items in this set.
+
+{% for item in items %}
+## Problem {{ loop.index }}
+
+{{ item.statement }}
+
+*Seed `{{ item.seed }}` — keep it: your attempt is logged against this exact item.*
+{% endfor %}

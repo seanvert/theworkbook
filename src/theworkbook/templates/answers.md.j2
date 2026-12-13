@@ -1,0 +1,30 @@
+# {{ title }} — Answers
+
+Answer key for `workbook.md`. Hints first, then the full solution. The
+metadata line records the fusion roles: **structure** (what the object is),
+**lens** (viewpoint used), **constraint** (side rule), plus the oracle checks
+that verified this exact item.
+
+{% for item in items %}
+## Problem {{ loop.index }} — `{{ item.id }}`
+
+<details>
+<summary>Hints</summary>
+
+{% for hint in item.hints %}
+- {{ hint }}
+{% endfor %}
+</details>
+
+<details>
+<summary>Solution</summary>
+
+{% for step in item.solution_steps %}
+{{ loop.index }}. {{ step }}
+{% endfor %}
+
+**Answer:** {{ item.answer }}
+</details>
+
+`structure={{ item.structure_concept }}` · `lens={{ item.lens_concept }}` · `constraint={{ item.constraint_concept }}` · `seed={{ item.seed }}` · checks: {{ item.checks | join(", ") }}
+{% endfor %}

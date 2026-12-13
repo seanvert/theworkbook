@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "theworkbook"
+version = "0.1.0"
+description = "Dynamic concept-fusion math workbook generator (Linear Algebra + Recurrences/Markov MVP)"
+requires-python = ">=3.11"
+dependencies = [
+    "sympy",
+    "numpy",
+    "jinja2",
+    "mcp>=2,<3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+theworkbook = "theworkbook.cli:main"
+theworkbook-mcp = "theworkbook.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+theworkbook = ["templates/*.j2"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

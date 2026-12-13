@@ -1,0 +1,29 @@
+# {{ title }} — Resolutions
+
+Solved version of `workbook.md`: each problem followed by its full worked
+resolution — hints, step-by-step solution, and final answer. Attempt the
+problem yourself before reading its resolution.
+
+{% for item in items %}
+## Problem {{ loop.index }}
+
+{{ item.statement }}
+
+### Resolution
+
+**Hints**
+
+{% for hint in item.hints %}
+- {{ hint }}
+{% endfor %}
+
+**Step-by-step**
+
+{% for step in item.solution_steps %}
+{{ loop.index }}. {{ step }}
+{% endfor %}
+
+**Answer:** {{ item.answer }}
+
+*Seed `{{ item.seed }}` · verified by {{ item.checks | length }} oracle checks.*
+{% endfor %}
